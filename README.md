@@ -6,6 +6,10 @@ A backend REST API for managing tasks and projects. Built with Spring Boot and P
 
 Java 21, Spring Boot 4.0.5, PostgreSQL 16, Flyway, Spring Security, JWT, BCrypt, Docker
 
+## Migration File and Seed Sql
+
+Please find migration schema & seed sql in /main/resources/db/migration.
+
 ## How to run
 
 ### With Docker (recommended)

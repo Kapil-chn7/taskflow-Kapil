@@ -10,6 +10,11 @@ Java 21, Spring Boot 4.0.5, PostgreSQL 16, Flyway, Spring Security, JWT, BCrypt,
 
 Please find migration schema & seed sql in /main/resources/db/migration.
 
+## PostMan Collection
+
+Please download it from this link 
+https://drive.google.com/file/d/1I5gN48Fs7WU_P8GRhvpxvlNt66B7ddb-/view?usp=sharing
+
 ## How to run
 
 ### With Docker (recommended)
